@@ -21,7 +21,7 @@ permissions:
 
 env:
   NAME: TinyGW
-  VERSION: "15.2.0"
+  VERSION: "16.2.0"
 
 jobs:
   build:
